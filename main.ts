@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Restart required to install updates: we fixed the bug where 'Remind me later' worked. Your 40 unsaved tabs send their regards.";
+  "Restart required in 10 minutes: we fixed the bug where 'Remind me later' worked. Yes, mid-sentence — your 40 unsaved tabs are coming with us.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
